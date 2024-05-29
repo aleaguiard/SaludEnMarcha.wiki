@@ -1,6 +1,6 @@
 Bienvenido/Bienvenida a SaludEnMarcha wiki!
 
-![Imagen](img/logo2.png)
+![](https://https://github.com/aleaguiard/SaludEnMarcha/blob/main/img/logo2.png)
 
 SaludEnMarcha es una aplicación móvil diseñada para dispositivos Android que integra funcionalidades clave relacionadas con la actividad física, la alimentación y el seguimiento de parámetros de salud. La aplicación permite a los usuarios registrar su actividad física utilizando el GPS de sus dispositivos móviles para mapear rutas y calcular distancias recorridas. Además, ofrece la posibilidad de registrar la ingesta de alimentos y otros parámetros de salud como la medicación, el pulso y el peso. También incluye un botón de emergencia que conecta al usuario con el servicio de emergencias 112 en caso de necesidad urgente.
 
