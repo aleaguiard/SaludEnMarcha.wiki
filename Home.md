@@ -10,4 +10,9 @@ SaludEnMarcha es una aplicación móvil diseñada para dispositivos Android que 
 
 [![SaludEnMarcha funcionalidad](https://img.youtube.com/vi/s4cBCk83yH0/0.jpg)](https://youtu.be/s4cBCk83yH0)
 
+## Video de actividad GPS.
+
+[![Video de funcionalidad actividad GPS](https://img.youtube.com/vi/I4r7qviXQro/0.jpg)](https://youtu.be/I4r7qviXQro)
+
+
 
